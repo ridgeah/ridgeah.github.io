@@ -69,6 +69,8 @@ a:not(.btn):hover{text-decoration-color:currentColor;text-underline-offset:.3em;
 .hero-role{display:block;margin-top:1.1rem;font-size:clamp(1rem,.9rem + .4vw,1.2rem);font-stretch:108%;font-weight:560;letter-spacing:0;line-height:1.3;color:var(--steel)}
 .hero-copy{grid-area:copy;display:grid;gap:2rem;max-width:36rem}
 .lead{font-size:clamp(1.2rem,1rem + .7vw,1.45rem);line-height:1.55;color:var(--chrome);font-weight:400}
+.hero-more{display:grid;gap:1rem;max-width:64ch;margin-top:-.5rem;color:var(--steel);font-size:1.0625rem;line-height:1.65}
+.hero-more p{text-wrap:pretty}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;list-style:none}
 .actions a:not(.btn){font-family:var(--display);font-weight:560;font-stretch:108%;font-size:1rem;display:inline-flex;align-items:center;min-height:44px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.35rem;border-radius:4px;background:var(--chrome);color:var(--hangar);text-decoration:none;font-family:var(--display);font-weight:640;font-stretch:110%;font-size:1rem;box-shadow:0 1px 0 rgb(255 255 255 / .5) inset,0 6px 18px -6px rgb(0 0 0 / .6);transition:background-color .2s var(--ease-out),box-shadow .25s var(--ease-out),transform .25s var(--ease-out)}
